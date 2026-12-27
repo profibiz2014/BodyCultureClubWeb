@@ -1,0 +1,185 @@
+@{
+    ViewData["Title"] = "Signature Experiences";
+    var experienceImage0 = Url.Content("~/images/signature_header.jpg");
+    var experienceImage1 = Url.Content("~/images/hydrorestore.jpg");
+    var experienceImage2 = Url.Content("~/images/hydrorevive.jpg");
+    var experienceImage3 = Url.Content("~/images/ashiatsu.jpg");
+    var experienceImage4 = Url.Content("~/images/nova-soma.jpg");
+    var experienceImage5 = Url.Content("~/images/thermal-experience.jpg");
+    var experienceImage6 = Url.Content("~/images/shirodhara.jpg");
+}
+
+<!-- Signature Experiences Hero -->
+<section class="hero" style="min-height: 60vh;">
+    <div class="hero-bg" style="background: linear-gradient(rgba(10, 10, 10, 0.48), rgba(10, 10, 10, 0.82)), url('@experienceImage0') center/cover no-repeat;"></div>
+    <div class="hero-content" style="padding-top: 100px;">
+        <p class="hero-subtitle">Therapies &amp; Rituals</p>
+        <h1 class="hero-title">Signature Experiences</h1>
+        <p class="hero-text">Discover the therapeutic practices and timeless rituals that define Body Culture Club.</p>
+    </div>
+</section>
+
+<!-- Experiences Navigation -->
+<section style="padding: 32px 0; background: var(--color-secondary); border-bottom: 1px solid var(--color-border);">
+    <div class="container">
+        <nav class="d-flex flex-wrap justify-content-center gap-2" aria-label="Explore signature experiences">
+            <a href="#hydrorestore" class="btn btn-outline">HydroRestore</a>
+            <a href="#hydrorevive" class="btn btn-outline">HydroRevive</a>
+            <a href="#ashiatsu" class="btn btn-outline">Ashiatsu</a>
+            <a href="#nova-soma" class="btn btn-outline">Nova Soma</a>
+            <a href="#thermal-experience" class="btn btn-outline">The Thermal Experience</a>
+            <a href="#shirodhara" class="btn btn-outline">Shirodhara</a>
+        </nav>
+    </div>
+</section>
+
+<!-- HydroRestore -->
+<section class="about-section" id="hydrorestore" style="scroll-margin-top: 100px; background: var(--color-primary);">
+    <div class="container">
+        <div class="row align-items-center g-4">
+            <div class="col-lg-6" data-aos="fade-right">
+                <div class="about-image">
+                    <img src="@experienceImage1" alt="Warm-water hydrotherapy bath illustrating HydroRestore" loading="lazy"
+                         style="width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover;">
+                </div>
+            </div>
+            <div class="col-lg-6" data-aos="fade-left">
+                <div class="about-content">
+                    <p class="section-subtitle text-start">Underwater Massage</p>
+                    <h2 class="section-title text-start">HydroRestore</h2>
+                    <p>HydroRestore brings the therapeutic power of touch together with the sensory qualities of water. Relax in a warm hydrotherapy bath while a therapist uses a directed underwater water jet, adapting the treatment to your individual needs and comfort.</p>
+                    <p>The warmth of immersion and the flowing pressure of water create a distinctive experience of rest and therapeutic bodywork.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- HydroRevive -->
+<section class="about-section" id="hydrorevive" style="scroll-margin-top: 100px; background: var(--color-secondary);">
+    <div class="container">
+        <div class="row align-items-center g-4 flex-lg-row-reverse">
+            <div class="col-lg-6" data-aos="fade-left">
+                <div class="about-image">
+                    <img src="@experienceImage2" alt="Directed water jets illustrating the Charcot hydrotherapy method" loading="lazy"
+                         style="width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover;">
+                </div>
+            </div>
+            <div class="col-lg-6" data-aos="fade-right">
+                <div class="about-content">
+                    <p class="section-subtitle text-start">Charcot Method</p>
+                    <h2 class="section-title text-start">HydroRevive</h2>
+                    <p>Inspired by a traditional European hydrotherapy method, HydroRevive uses controlled, directed water jets in a dedicated shower area. The therapist guides the water across selected areas of the body, with the experience adapted to your comfort.</p>
+                    <p>An invigorating alternative to a conventional bathing ritual, it offers a dynamic sensory encounter with water.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Ashiatsu -->
+<section class="about-section" id="ashiatsu" style="scroll-margin-top: 100px; background: var(--color-primary);">
+    <div class="container">
+        <div class="row align-items-center g-4">
+            <div class="col-lg-6" data-aos="fade-right">
+                <div class="about-image">
+                    <img src="@experienceImage3" alt="Ashiatsu treatment table with overhead support bars" loading="lazy"
+                         style="width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover;">
+                </div>
+            </div>
+            <div class="col-lg-6" data-aos="fade-left">
+                <div class="about-content">
+                    <p class="section-subtitle text-start">Barefoot Massage</p>
+                    <h2 class="section-title text-start">Ashiatsu</h2>
+                    <p>Ashiatsu is a specialized barefoot massage technique in which a trained therapist uses overhead support bars for balance and controlled pressure. Broad, flowing strokes are delivered with the feet rather than solely with the hands.</p>
+                    <p>The technique allows for a fluid and deeply focused approach to bodywork, with pressure adjusted to your preferences and treatment goals.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Nova Soma -->
+<section class="about-section" id="nova-soma" style="scroll-margin-top: 100px; background: var(--color-secondary);">
+    <div class="container">
+        <div class="row align-items-center g-4 flex-lg-row-reverse">
+            <div class="col-lg-6" data-aos="fade-left">
+                <div class="about-image">
+                    <img src="@experienceImage4" alt="A hammam foam ritual on a warmed stone treatment table" loading="lazy"
+                         style="width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover;">
+                </div>
+            </div>
+            <div class="col-lg-6" data-aos="fade-right">
+                <div class="about-content">
+                    <p class="section-subtitle text-start">Traditional Hammam Ritual</p>
+                    <h2 class="section-title text-start">Nova Soma</h2>
+                    <p>Rooted in traditional hammam bathing culture, Nova Soma combines the warmth of a heated treatment surface with gentle exfoliation and soft, enveloping soap foam.</p>
+                    <p>The ritual is an invitation to slow down, experience the textures and warmth of bathing, and enjoy a quiet moment of restoration.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- The Thermal Experience -->
+<section class="about-section" id="thermal-experience" style="scroll-margin-top: 100px; background: var(--color-primary);">
+    <div class="container">
+        <div class="row align-items-center g-4">
+            <div class="col-lg-6" data-aos="fade-right">
+                <div class="about-image">
+                    <img src="@experienceImage5" alt="Amber-lit sauna and cold plunge" loading="lazy"
+                         style="width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover;">
+                </div>
+            </div>
+            <div class="col-lg-6" data-aos="fade-left">
+                <div class="about-content">
+                    <p class="section-subtitle text-start">Sauna, Steam &amp; Cold Immersion</p>
+                    <h2 class="section-title text-start">The Thermal Experience</h2>
+                    <p>Discover the timeless practice of contrast bathing through sauna, steam, cold-water immersion and moments of rest. Move through the thermal spaces at your own pace, choosing the experiences that feel appropriate for you.</p>
+                    <p>Take time between rituals to pause and enjoy our social and tea lounge. The experience is designed around the balance of warmth, refreshment and relaxation.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Shirodhara -->
+<section class="about-section" id="shirodhara" style="scroll-margin-top: 100px; background: var(--color-secondary);">
+    <div class="container">
+        <div class="row align-items-center g-4 flex-lg-row-reverse">
+            <div class="col-lg-6" data-aos="fade-left">
+                <div class="about-image">
+                    <img src="@experienceImage6" alt="A traditional brass Shirodhara vessel with flowing oil" loading="lazy"
+                         style="width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover;">
+                </div>
+            </div>
+            <div class="col-lg-6" data-aos="fade-right">
+                <div class="about-content">
+                    <p class="section-subtitle text-start">The Art of Stillness</p>
+                    <h2 class="section-title text-start">Shirodhara</h2>
+                    <p>Inspired by a traditional Ayurvedic ritual, Shirodhara is a gentle experience in which warm oil flows in a continuous stream over the forehead while you rest.</p>
+                    <p>Quiet, warmth and the soothing rhythm of the oil create a sensory experience centred on stillness and intentional relaxation.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Explore and Book -->
+<section style="padding: 70px 0; background: var(--color-primary);">
+    <div class="container text-center" data-aos="fade-up">
+        <h2 class="section-title">Discover Your Own Ritual</h2>
+        <p style="max-width: 650px; margin: 0 auto 24px; color: var(--color-text-muted);">
+            Each experience offers a different way to care for the body.
+            Explore our full range of services or book the experience that speaks to you.
+        </p>
+        <div class="d-flex flex-wrap justify-content-center gap-3">
+            <a href="/Home/Services" class="btn btn-outline">View All Services</a>
+            <a href="/Home/Reservations" class="btn btn-primary">Book Your Experience</a>
+        </div>
+        <p class="mt-4" style="color: var(--color-text-muted); font-size: 0.9rem;">
+            If you have questions about the suitability of an experience, please speak with our team before booking.
+        </p>
+    </div>
+</section>
+

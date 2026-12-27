@@ -1,0 +1,228 @@
+@{
+    ViewData["Title"] = "Journal & Blog";
+}
+
+<section class="hero" style="min-height: 50vh;">
+        <div class="hero-bg" style="background: linear-gradient(rgba(10, 10, 10, 0.8), rgba(10, 10, 10, 0.9)), url('https://images.unsplash.com/photo-1556910103-1c02745aae4d?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80') center/cover no-repeat;"></div>
+        <div class="hero-content" style="padding-top: 100px;">
+            <p class="hero-subtitle">Latest Stories</p>
+            <h1 class="hero-title">Our Blog</h1>
+        </div>
+    </section>
+
+    <section>
+        <div class="container">
+            <div class="row">
+                <!-- Main Blog Content -->
+                <div class="col-lg-8">
+                    <!-- Featured Post -->
+                    <article class="blog-card mb-5" data-aos="fade-up">
+                        <div class="blog-image" style="height: 400px;">
+                            <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80" alt="Chef Cooking" style="height: 100%;">
+                            <div class="blog-date">
+                                <span class="day">15</span>
+                                <span class="month">Feb</span>
+                            </div>
+                        </div>
+                        <div class="blog-content" style="padding: 40px;">
+                            <span class="blog-category">Culinary Arts</span>
+                            <h2 class="blog-title" style="font-size: 2rem;">The Art of Plating: A Chef's Perspective</h2>
+                            <p class="blog-excerpt" style="font-size: 1.1rem;">
+                                Discover the philosophy behind our visual presentation and how we transform each plate into a canvas. 
+                                Chef Marcus Sterling shares his insights on the intersection of culinary art and visual aesthetics...
+                            </p>
+                            <a href="#" class="read-more">Read Full Article <i class="bi bi-arrow-right"></i></a>
+                        </div>
+                    </article>
+
+                    <!-- Blog Grid -->
+                    <div class="row">
+                        <div class="col-md-6 mb-4" data-aos="fade-up" data-aos-delay="100">
+                            <article class="blog-card h-100">
+                                <div class="blog-image">
+                                    <img src="https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Wine Selection">
+                                    <div class="blog-date">
+                                        <span class="day">08</span>
+                                        <span class="month">Feb</span>
+                                    </div>
+                                </div>
+                                <div class="blog-content">
+                                    <span class="blog-category">Wine & Dine</span>
+                                    <h3 class="blog-title">Winter Wine Collection 2024</h3>
+                                    <p class="blog-excerpt">Explore our sommelier's selection of the finest winter wines...</p>
+                                    <a href="#" class="read-more">Read More <i class="bi bi-arrow-right"></i></a>
+                                </div>
+                            </article>
+                        </div>
+                        
+                        <div class="col-md-6 mb-4" data-aos="fade-up" data-aos-delay="200">
+                            <article class="blog-card h-100">
+                                <div class="blog-image">
+                                    <img src="https://images.unsplash.com/photo-1559339352-11d035aa65de?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Valentine's Event">
+                                    <div class="blog-date">
+                                        <span class="day">01</span>
+                                        <span class="month">Feb</span>
+                                    </div>
+                                </div>
+                                <div class="blog-content">
+                                    <span class="blog-category">Events</span>
+                                    <h3 class="blog-title">Valentine's Day Special Menu</h3>
+                                    <p class="blog-excerpt">Join us for an unforgettable evening of romance...</p>
+                                    <a href="#" class="read-more">Read More <i class="bi bi-arrow-right"></i></a>
+                                </div>
+                            </article>
+                        </div>
+                        
+                        <div class="col-md-6 mb-4" data-aos="fade-up" data-aos-delay="300">
+                            <article class="blog-card h-100">
+                                <div class="blog-image">
+                                    <img src="https://images.unsplash.com/photo-1600565193348-f74bd3c7ccdf?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Fresh Ingredients">
+                                    <div class="blog-date">
+                                        <span class="day">25</span>
+                                        <span class="month">Jan</span>
+                                    </div>
+                                </div>
+                                <div class="blog-content">
+                                    <span class="blog-category">Sustainability</span>
+                                    <h3 class="blog-title">Farm to Table: Our Sourcing Philosophy</h3>
+                                    <p class="blog-excerpt">How we partner with local farmers to bring you the freshest ingredients...</p>
+                                    <a href="#" class="read-more">Read More <i class="bi bi-arrow-right"></i></a>
+                                </div>
+                            </article>
+                        </div>
+                        
+                        <div class="col-md-6 mb-4" data-aos="fade-up" data-aos-delay="400">
+                            <article class="blog-card h-100">
+                                <div class="blog-image">
+                                    <img src="https://culinaryschool.ru/wp-content/uploads/2017/12/rabota-shef-povarom-fakti-raboti.jpg" alt="Dessert Making">
+                                    <div class="blog-date">
+                                        <span class="day">18</span>
+                                        <span class="month">Jan</span>
+                                    </div>
+                                </div>
+                                <div class="blog-content">
+                                    <span class="blog-category">Pastry</span>
+                                    <h3 class="blog-title">Behind the Scenes: Dessert Creation</h3>
+                                    <p class="blog-excerpt">Pastry Chef Sarah Chen reveals the secrets of our signature desserts...</p>
+                                    <a href="#" class="read-more">Read More <i class="bi bi-arrow-right"></i></a>
+                                </div>
+                            </article>
+                        </div>
+                    </div>
+
+                    <!-- Pagination -->
+                    <nav aria-label="Blog pagination" class="mt-5">
+                        <ul class="pagination justify-content-center">
+                            <li class="page-item disabled">
+                                <a class="page-link" href="#" tabindex="-1" style="background: transparent; border-color: var(--color-border); color: var(--color-text-muted);">Previous</a>
+                            </li>
+                            <li class="page-item active">
+                                <a class="page-link" href="#" style="background: var(--color-accent); border-color: var(--color-accent); color: var(--color-primary);">1</a>
+                            </li>
+                            <li class="page-item">
+                                <a class="page-link" href="#" style="background: transparent; border-color: var(--color-border); color: var(--color-text-muted);">2</a>
+                            </li>
+                            <li class="page-item">
+                                <a class="page-link" href="#" style="background: transparent; border-color: var(--color-border); color: var(--color-text-muted);">3</a>
+                            </li>
+                            <li class="page-item">
+                                <a class="page-link" href="#" style="background: transparent; border-color: var(--color-border); color: var(--color-text-muted);">Next</a>
+                            </li>
+                        </ul>
+                    </nav>
+                </div>
+
+                <!-- Sidebar -->
+                <div class="col-lg-4" data-aos="fade-left">
+                    <div style="position: sticky; top: 100px;">
+                        <!-- Search -->
+                        <div class="mb-4" style="background: var(--color-secondary); padding: 30px; border: 1px solid var(--color-border);">
+                            <h4 style="color: var(--color-accent); margin-bottom: 20px; font-family: var(--font-primary);">Search</h4>
+                            <form class="newsletter-form">
+                                <div class="input-group">
+                                    <input type="text" class="form-control" placeholder="Search articles...">
+                                    <button class="btn btn-primary" type="submit"><i class="bi bi-search"></i></button>
+                                </div>
+                            </form>
+                        </div>
+
+                        <!-- Categories -->
+                        <div class="mb-4" style="background: var(--color-secondary); padding: 30px; border: 1px solid var(--color-border);">
+                            <h4 style="color: var(--color-accent); margin-bottom: 20px; font-family: var(--font-primary);">Categories</h4>
+                            <ul style="list-style: none; padding: 0; margin: 0;">
+                                <li style="margin-bottom: 10px;">
+                                    <a href="#" style="color: var(--color-text-muted); display: flex; justify-content: space-between;">
+                                        <span>Culinary Arts</span>
+                                        <span style="color: var(--color-accent);">(12)</span>
+                                    </a>
+                                </li>
+                                <li style="margin-bottom: 10px;">
+                                    <a href="#" style="color: var(--color-text-muted); display: flex; justify-content: space-between;">
+                                        <span>Wine & Dine</span>
+                                        <span style="color: var(--color-accent);">(8)</span>
+                                    </a>
+                                </li>
+                                <li style="margin-bottom: 10px;">
+                                    <a href="#" style="color: var(--color-text-muted); display: flex; justify-content: space-between;">
+                                        <span>Events</span>
+                                        <span style="color: var(--color-accent);">(6)</span>
+                                    </a>
+                                </li>
+                                <li style="margin-bottom: 10px;">
+                                    <a href="#" style="color: var(--color-text-muted); display: flex; justify-content: space-between;">
+                                        <span>Behind the Scenes</span>
+                                        <span style="color: var(--color-accent);">(10)</span>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="#" style="color: var(--color-text-muted); display: flex; justify-content: space-between;">
+                                        <span>Sustainability</span>
+                                        <span style="color: var(--color-accent);">(4)</span>
+                                    </a>
+                                </li>
+                            </ul>
+                        </div>
+
+                        <!-- Recent Posts -->
+                        <div class="mb-4" style="background: var(--color-secondary); padding: 30px; border: 1px solid var(--color-border);">
+                            <h4 style="color: var(--color-accent); margin-bottom: 20px; font-family: var(--font-primary);">Recent Posts</h4>
+                            <div class="d-flex mb-3" style="gap: 15px;">
+                                <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?ixlib=rb-4.0.3&auto=format&fit=crop&w=150&q=80" alt="" style="width: 80px; height: 80px; object-fit: cover;">
+                                <div>
+                                    <a href="#" style="color: var(--color-text); font-weight: 500; display: block; margin-bottom: 5px;">The Art of Plating</a>
+                                    <span style="color: var(--color-text-muted); font-size: 0.85rem;">Feb 15, 2024</span>
+                                </div>
+                            </div>
+                            <div class="d-flex mb-3" style="gap: 15px;">
+                                <img src="https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?ixlib=rb-4.0.3&auto=format&fit=crop&w=150&q=80" alt="" style="width: 80px; height: 80px; object-fit: cover;">
+                                <div>
+                                    <a href="#" style="color: var(--color-text); font-weight: 500; display: block; margin-bottom: 5px;">Winter Wine Collection</a>
+                                    <span style="color: var(--color-text-muted); font-size: 0.85rem;">Feb 08, 2024</span>
+                                </div>
+                            </div>
+                            <div class="d-flex" style="gap: 15px;">
+                                <img src="https://images.unsplash.com/photo-1559339352-11d035aa65de?ixlib=rb-4.0.3&auto=format&fit=crop&w=150&q=80" alt="" style="width: 80px; height: 80px; object-fit: cover;">
+                                <div>
+                                    <a href="#" style="color: var(--color-text); font-weight: 500; display: block; margin-bottom: 5px;">Valentine's Day Menu</a>
+                                    <span style="color: var(--color-text-muted); font-size: 0.85rem;">Feb 01, 2024</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Newsletter -->
+                        <div style="background: var(--color-secondary); padding: 30px; border: 1px solid var(--color-border);">
+                            <h4 style="color: var(--color-accent); margin-bottom: 15px; font-family: var(--font-primary);">Newsletter</h4>
+                            <p style="color: var(--color-text-muted); font-size: 0.9rem; margin-bottom: 20px;">Subscribe for the latest updates and exclusive offers.</p>
+                            <form class="newsletter-form">
+                                <div class="input-group mb-3">
+                                    <input type="email" class="form-control" placeholder="Your email" required>
+                                </div>
+                                <button class="btn btn-primary w-100" type="submit">Subscribe</button>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+

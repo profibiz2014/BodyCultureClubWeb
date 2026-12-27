@@ -1,0 +1,522 @@
+@{
+    ViewData["Title"] = "Our Menu";
+}
+
+<!-- Page Header -->
+    <section class="hero" style="min-height: 60vh;">
+        <div class="hero-bg" style="background: linear-gradient(rgba(10, 10, 10, 0.8), rgba(10, 10, 10, 0.9)), url('https://images.unsplash.com/photo-1414235077428-338989a2e8c0?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80') center/cover no-repeat;"></div>
+        <div class="hero-content" style="padding-top: 100px;">
+            <p class="hero-subtitle">Culinary Excellence</p>
+            <h1 class="hero-title">Our Menu</h1>
+        </div>
+    </section>
+
+    <!-- Menu Navigation -->
+    <section style="padding: 40px 0; background: var(--color-secondary); border-bottom: 1px solid var(--color-border);">
+        <div class="container">
+            <div class="row">
+                <div class="col-12">
+                    <ul class="nav nav-pills justify-content-center flex-wrap" id="menuTab" role="tablist">
+                        <li class="nav-item" role="presentation">
+                            <button class="nav-link active btn btn-outline" id="appetizers-tab" data-bs-toggle="pill" data-bs-target="#appetizers" type="button" role="tab" style="margin: 5px;">Appetizers</button>
+                        </li>
+                        <li class="nav-item" role="presentation">
+                            <button class="nav-link btn btn-outline" id="mains-tab" data-bs-toggle="pill" data-bs-target="#mains" type="button" role="tab" style="margin: 5px;">Main Courses</button>
+                        </li>
+                        <li class="nav-item" role="presentation">
+                            <button class="nav-link btn btn-outline" id="seafood-tab" data-bs-toggle="pill" data-bs-target="#seafood" type="button" role="tab" style="margin: 5px;">Seafood</button>
+                        </li>
+                        <li class="nav-item" role="presentation">
+                            <button class="nav-link btn btn-outline" id="desserts-tab" data-bs-toggle="pill" data-bs-target="#desserts" type="button" role="tab" style="margin: 5px;">Desserts</button>
+                        </li>
+                        <li class="nav-item" role="presentation">
+                            <button class="nav-link btn btn-outline" id="wine-tab" data-bs-toggle="pill" data-bs-target="#wine" type="button" role="tab" style="margin: 5px;">Wine & Bar</button>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Content -->
+    <section style="background: var(--color-primary);">
+        <div class="container">
+            <div class="tab-content" id="menuTabContent">
+                
+                <!-- Appetizers -->
+                <div class="tab-pane fade show active" id="appetizers" role="tabpanel">
+                    <div class="row">
+                        <div class="col-lg-6">
+                            <div class="menu-category" data-aos="fade-right">
+                                <h3 class="menu-category-title">Cold Appetizers</h3>
+                                
+                                <div class="menu-item">
+                                    <div class="menu-item-info">
+                                        <h4>Oysters on the Half Shell <span class="menu-badge">Fresh</span></h4>
+                                        <p>Half dozen, mignonette, cocktail sauce</p>
+                                    </div>
+                                    <span class="menu-item-price">$32</span>
+                                </div>
+                                
+                                <div class="menu-item">
+                                    <div class="menu-item-info">
+                                        <h4>Tuna Tartare</h4>
+                                        <p>Avocado, sesame, yuzu dressing, crispy wonton</p>
+                                    </div>
+                                    <span class="menu-item-price">$38</span>
+                                </div>
+                                
+                                <div class="menu-item">
+                                    <div class="menu-item-info">
+                                        <h4>Beef Carpaccio</h4>
+                                        <p>Truffle aioli, arugula, parmesan, capers</p>
+                                    </div>
+                                    <span class="menu-item-price">$34</span>
+                                </div>
+                                
+                                <div class="menu-item">
+                                    <div class="menu-item-info">
+                                        <h4>Burrata Salad</h4>
+                                        <p>Heirloom tomatoes, basil oil, aged balsamic</p>
+                                    </div>
+                                    <span class="menu-item-price">$28</span>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="col-lg-6">
+                            <div class="menu-category" data-aos="fade-left">
+                                <h3 class="menu-category-title">Hot Appetizers</h3>
+                                
+                                <div class="menu-item">
+                                    <div class="menu-item-info">
+                                        <h4>Seared Foie Gras <span class="menu-badge">Chef's</span></h4>
+                                        <p>Fig compote, brioche, port wine reduction</p>
+                                    </div>
+                                    <span class="menu-item-price">$42</span>
+                                </div>
+                                
+                                <div class="menu-item">
+                                    <div class="menu-item-info">
+                                        <h4>Crispy Calamari</h4>
+                                        <p>Lemon aioli, marinara, fresh herbs</p>
+                                    </div>
+                                    <span class="menu-item-price">$26</span>
+                                </div>
+                                
+                                <div class="menu-item">
+                                    <div class="menu-item-info">
+                                        <h4>Escargots de Bourgogne</h4>
+                                        <p>Garlic herb butter, puff pastry</p>
+                                    </div>
+                                    <span class="menu-item-price">$24</span>
+                                </div>
+                                
+                                <div class="menu-item">
+                                    <div class="menu-item-info">
+                                        <h4>Wagyu Beef Sliders</h4>
+                                        <p>Truffle cheese, caramelized onions, brioche</p>
+                                    </div>
+                                    <span class="menu-item-price">$36</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Main Courses -->
+                <div class="tab-pane fade" id="mains" role="tabpanel">
+                    <div class="row">
+                        <div class="col-lg-6">
+                            <div class="menu-category">
+                                <h3 class="menu-category-title">Steaks & Chops</h3>
+                                
+                                <div class="menu-item">
+                                    <div class="menu-item-info">
+                                        <h4>Filet Mignon <span class="menu-badge">8oz</span></h4>
+                                        <p>Beef tenderloin, red wine reduction</p>
+                                    </div>
+                                    <span class="menu-item-price">$68</span>
+                                </div>
+                                
+                                <div class="menu-item">
+                                    <div class="menu-item-info">
+                                        <h4>Dry-Aged Ribeye <span class="menu-badge">Popular</span></h4>
+                                        <p>45-day aged, bone marrow butter, roasted garlic</p>
+                                    </div>
+                                    <span class="menu-item-price">$85</span>
+                                </div>
+                                
+                                <div class="menu-item">
+                                    <div class="menu-item-info">
+                                        <h4>Wagyu A5 Tenderloin</h4>
+                                        <p>Japanese A5, truffle jus, wasabi</p>
+                                    </div>
+                                    <span class="menu-item-price">$185</span>
+                                </div>
+                                
+                                <div class="menu-item">
+                                    <div class="menu-item-info">
+                                        <h4>Lamb Chops</h4>
+                                        <p>Herb crust, ratatouille, lamb jus</p>
+                                    </div>
+                                    <span class="menu-item-price">$72</span>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="col-lg-6">
+                            <div class="menu-category">
+                                <h3 class="menu-category-title">Poultry & Game</h3>
+                                
+                                <div class="menu-item">
+                                    <div class="menu-item-info">
+                                        <h4>Pan-Seared Duck Breast</h4>
+                                        <p>Cherry gastrique, confit leg, wild rice</p>
+                                    </div>
+                                    <span class="menu-item-price">$68</span>
+                                </div>
+                                
+                                <div class="menu-item">
+                                    <div class="menu-item-info">
+                                        <h4>Roasted Chicken Supreme</h4>
+                                        <p>Black truffle, foie gras stuffing, jus</p>
+                                    </div>
+                                    <span class="menu-item-price">$58</span>
+                                </div>
+                                
+                                <div class="menu-item">
+                                    <div class="menu-item-info">
+                                        <h4>Venison Loin</h4>
+                                        <p>Juniper berry sauce, root vegetables</p>
+                                    </div>
+                                    <span class="menu-item-price">$78</span>
+                                </div>
+                                
+                                <div class="menu-item">
+                                    <div class="menu-item-info">
+                                        <h4>Quail</h4>
+                                        <p>Prosciutto-wrapped, grape reduction</p>
+                                    </div>
+                                    <span class="menu-item-price">$52</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Seafood -->
+                <div class="tab-pane fade" id="seafood" role="tabpanel">
+                    <div class="row">
+                        <div class="col-lg-6">
+                            <div class="menu-category">
+                                <h3 class="menu-category-title">Fresh Catch</h3>
+                                
+                                <div class="menu-item">
+                                    <div class="menu-item-info">
+                                        <h4>Chilean Sea Bass</h4>
+                                        <p>Miso glaze, bok choy, ginger broth</p>
+                                    </div>
+                                    <span class="menu-item-price">$72</span>
+                                </div>
+                                
+                                <div class="menu-item">
+                                    <div class="menu-item-info">
+                                        <h4>Atlantic Salmon</h4>
+                                        <p>Champagne beurre blanc, asparagus</p>
+                                    </div>
+                                    <span class="menu-item-price">$58</span>
+                                </div>
+                                
+                                <div class="menu-item">
+                                    <div class="menu-item-info">
+                                        <h4>Branzino</h4>
+                                        <p>Whole roasted, lemon, capers, herbs</p>
+                                    </div>
+                                    <span class="menu-item-price">$65</span>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="col-lg-6">
+                            <div class="menu-category">
+                                <h3 class="menu-category-title">Shellfish</h3>
+                                
+                                <div class="menu-item">
+                                    <div class="menu-item-info">
+                                        <h4>Lobster Thermidor <span class="menu-badge">Signature</span></h4>
+                                        <p>Cognac cream sauce, gruyère crust</p>
+                                    </div>
+                                    <span class="menu-item-price">$95</span>
+                                </div>
+                                
+                                <div class="menu-item">
+                                    <div class="menu-item-info">
+                                        <h4>Seafood Tower <span class="menu-badge">2 Pers</span></h4>
+                                        <p>Lobster, crab, shrimp, oysters, caviar</p>
+                                    </div>
+                                    <span class="menu-item-price">$195</span>
+                                </div>
+                                
+                                <div class="menu-item">
+                                    <div class="menu-item-info">
+                                        <h4>Diver Scallops</h4>
+                                        <p>Cauliflower purée, brown butter, capers</p>
+                                    </div>
+                                    <span class="menu-item-price">$68</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Desserts -->
+                <div class="tab-pane fade" id="desserts" role="tabpanel">
+                    <div class="row">
+                        <div class="col-lg-6">
+                            <div class="menu-category">
+                                <h3 class="menu-category-title">Sweet Creations</h3>
+                                
+                                <div class="menu-item">
+                                    <div class="menu-item-info">
+                                        <h4>Golden Chocolate Sphere <span class="menu-badge">Chef's</span></h4>
+                                        <p>Dark chocolate mousse, 24k gold, caramel</p>
+                                    </div>
+                                    <span class="menu-item-price">$28</span>
+                                </div>
+                                
+                                <div class="menu-item">
+                                    <div class="menu-item-info">
+                                        <h4>Crème Brûlée</h4>
+                                        <p>Madagascar vanilla, fresh berries</p>
+                                    </div>
+                                    <span class="menu-item-price">$18</span>
+                                </div>
+                                
+                                <div class="menu-item">
+                                    <div class="menu-item-info">
+                                        <h4>Tiramisu</h4>
+                                        <p>Espresso-soaked ladyfingers, mascarpone</p>
+                                    </div>
+                                    <span class="menu-item-price">$20</span>
+                                </div>
+                                
+                                <div class="menu-item">
+                                    <div class="menu-item-info">
+                                        <h4>Soufflé au Grand Marnier</h4>
+                                        <p>Orange liqueur, vanilla crème anglaise</p>
+                                    </div>
+                                    <span class="menu-item-price">$24</span>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="col-lg-6">
+                            <div class="menu-category">
+                                <h3 class="menu-category-title">Cheese & Extras</h3>
+                                
+                                <div class="menu-item">
+                                    <div class="menu-item-info">
+                                        <h4>Artisanal Cheese Selection</h4>
+                                        <p>Five varieties, honeycomb, dried fruits</p>
+                                    </div>
+                                    <span class="menu-item-price">$32</span>
+                                </div>
+                                
+                                <div class="menu-item">
+                                    <div class="menu-item-info">
+                                        <h4>Warm Apple Tart</h4>
+                                        <p>Caramel ice cream, calvados sauce</p>
+                                    </div>
+                                    <span class="menu-item-price">$22</span>
+                                </div>
+                                
+                                <div class="menu-item">
+                                    <div class="menu-item-info">
+                                        <h4>Macaron Selection</h4>
+                                        <p>Assorted flavors, six pieces</p>
+                                    </div>
+                                    <span class="menu-item-price">$16</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Wine & Bar -->
+                <div class="tab-pane fade" id="wine" role="tabpanel">
+                    <div class="row">
+                        <div class="col-lg-6">
+                            <div class="menu-category">
+                                <h3 class="menu-category-title">Champagne & Sparkling</h3>
+                                
+                                <div class="menu-item">
+                                    <div class="menu-item-info">
+                                        <h4>Dom Pérignon 2012</h4>
+                                        <p>By the glass or bottle</p>
+                                    </div>
+                                    <span class="menu-item-price">$65/$450</span>
+                                </div>
+                                
+                                <div class="menu-item">
+                                    <div class="menu-item-info">
+                                        <h4>Krug Grande Cuvée</h4>
+                                        <p>Prestigious champagne</p>
+                                    </div>
+                                    <span class="menu-item-price">$85/$550</span>
+                                </div>
+                                
+                                <div class="menu-item">
+                                    <div class="menu-item-info">
+                                        <h4>Veuve Clicquot</h4>
+                                        <p>Yellow Label Brut</p>
+                                    </div>
+                                    <span class="menu-item-price">$28/$180</span>
+                                </div>
+                            </div>
+                            
+                            <div class="menu-category">
+                                <h3 class="menu-category-title">Red Wine</h3>
+                                
+                                <div class="menu-item">
+                                    <div class="menu-item-info">
+                                        <h4>Château Margaux 2015</h4>
+                                        <p>First Growth Bordeaux</p>
+                                    </div>
+                                    <span class="menu-item-price">$850</span>
+                                </div>
+                                
+                                <div class="menu-item">
+                                    <div class="menu-item-info">
+                                        <h4>Opus One 2018</h4>
+                                        <p>Napa Valley Cabernet blend</p>
+                                    </div>
+                                    <span class="menu-item-price">$450</span>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="col-lg-6">
+                            <div class="menu-category">
+                                <h3 class="menu-category-title">Signature Cocktails</h3>
+                                
+                                <div class="menu-item">
+                                    <div class="menu-item-info">
+                                        <h4>Body Culture Club Martini <span class="menu-badge">Signature</span></h4>
+                                        <p>Belvedere vodka, white truffle, dry vermouth</p>
+                                    </div>
+                                    <span class="menu-item-price">$32</span>
+                                </div>
+                                
+                                <div class="menu-item">
+                                    <div class="menu-item-info">
+                                        <h4>Smoked Old Fashioned</h4>
+                                        <p>Woodford Reserve, maple, aromatic bitters</p>
+                                    </div>
+                                    <span class="menu-item-price">$28</span>
+                                </div>
+                                
+                                <div class="menu-item">
+                                    <div class="menu-item-info">
+                                        <h4>Truffle Negroni</h4>
+                                        <p>Gin, Campari, truffle-infused vermouth</p>
+                                    </div>
+                                    <span class="menu-item-price">$26</span>
+                                </div>
+                                
+                                <div class="menu-item">
+                                    <div class="menu-item-info">
+                                        <h4>Golden Elixir</h4>
+                                        <p>Champagne, St-Germain, edible gold</p>
+                                    </div>
+                                    <span class="menu-item-price">$34</span>
+                                </div>
+                            </div>
+                            
+                            <div class="menu-category">
+                                <h3 class="menu-category-title">Spirits</h3>
+                                
+                                <div class="menu-item">
+                                    <div class="menu-item-info">
+                                        <h4>Macallan 25 Year</h4>
+                                        <p>Single malt scotch</p>
+                                    </div>
+                                    <span class="menu-item-price">$95</span>
+                                </div>
+                                
+                                <div class="menu-item">
+                                    <div class="menu-item-info">
+                                        <h4>Louis XIII Cognac</h4>
+                                        <p>Rémy Martin, 1.5oz pour</p>
+                                    </div>
+                                    <span class="menu-item-price">$185</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tasting Menu Section -->
+    @* <section style="background: var(--color-secondary);">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6" data-aos="fade-right">
+                    <img src="https://images.wsj.net/im-66654572?width=700&height=504" alt="Tasting Menu" style="width: 100%; height: 500px; object-fit: cover;">
+                </div>
+                <div class="col-lg-6" data-aos="fade-left">
+                    <div style="padding: 40px;">
+                        <p class="section-subtitle text-start">Chef's Selection</p>
+                        <h2 class="section-title text-start">Tasting Menu Experience</h2>
+                        <p style="color: var(--color-text-muted); margin: 20px 0;">
+                            Embark on a culinary journey with our exclusive 7-course tasting menu, 
+                            personally curated by Chef Marcus Sterling. Each course is paired with 
+                            carefully selected wines to enhance your dining experience.
+                        </p>
+                        <ul style="color: var(--color-text-muted); list-style: none; padding: 0;">
+                            <li style="margin-bottom: 10px;"><i class="bi bi-check-circle" style="color: var(--color-accent); margin-right: 10px;"></i> 7 Signature Courses</li>
+                            <li style="margin-bottom: 10px;"><i class="bi bi-check-circle" style="color: var(--color-accent); margin-right: 10px;"></i> Wine Pairing Included</li>
+                            <li style="margin-bottom: 10px;"><i class="bi bi-check-circle" style="color: var(--color-accent); margin-right: 10px;"></i> Amuse-bouche & Petit Fours</li>
+                            <li style="margin-bottom: 10px;"><i class="bi bi-check-circle" style="color: var(--color-accent); margin-right: 10px;"></i> Chef's Table Option Available</li>
+                        </ul>
+                        <h3 style="color: var(--color-accent); margin: 30px 0 20px;">$285 per person</h3>
+                        <p style="font-size: 0.9rem; color: var(--color-text-muted);">Wine pairing additional $150</p>
+                        <a href="/Home/Reservations" class="btn btn-primary mt-4">Reserve Tasting Menu</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section> *@
+
+    <!-- Dietary Info -->
+    @* <section>
+        <div class="container text-center">
+            <p class="section-subtitle" data-aos="fade-up">Dietary Options</p>
+            <h2 class="section-title" data-aos="fade-up" data-aos-delay="100">Accommodating Every Guest</h2>
+            <div class="row mt-5">
+                <div class="col-md-3" data-aos="fade-up" data-aos-delay="200">
+                    <i class="bi bi-activity" style="font-size: 2.5rem; color: var(--color-accent);"></i>
+                    <h4 style="margin-top: 15px; color: var(--color-text);">Vegetarian</h4>
+                    <p style="color: var(--color-text-muted); font-size: 0.9rem;">Extensive plant-based options available</p>
+                </div>
+                <div class="col-md-3" data-aos="fade-up" data-aos-delay="300">
+                    <i class="bi bi-heart-pulse" style="font-size: 2.5rem; color: var(--color-accent);"></i>
+                    <h4 style="margin-top: 15px; color: var(--color-text);">Gluten-Free</h4>
+                    <p style="color: var(--color-text-muted); font-size: 0.9rem;">Many dishes can be modified</p>
+                </div>
+                <div class="col-md-3" data-aos="fade-up" data-aos-delay="400">
+                    <i class="bi bi-egg-fried" style="font-size: 2.5rem; color: var(--color-accent);"></i>
+                    <h4 style="margin-top: 15px; color: var(--color-text);">Vegan</h4>
+                    <p style="color: var(--color-text-muted); font-size: 0.9rem;">Dedicated vegan tasting menu</p>
+                </div>
+                <div class="col-md-3" data-aos="fade-up" data-aos-delay="500">
+                    <i class="bi bi-exclamation-triangle" style="font-size: 2.5rem; color: var(--color-accent);"></i>
+                    <h4 style="margin-top: 15px; color: var(--color-text);">Allergies</h4>
+                    <p style="color: var(--color-text-muted); font-size: 0.9rem;">Please inform us of any allergies</p>
+                </div>
+            </div>
+        </div>
+    </section> *@
+

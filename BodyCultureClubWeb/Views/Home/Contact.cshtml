@@ -1,0 +1,269 @@
+@{
+    ViewData["Title"] = "Contact Us";
+}
+
+<section class="hero" style="min-height: 50vh;">
+    <div class="hero-bg" style="background: linear-gradient(rgba(10, 10, 10, 0.8), rgba(10, 10, 10, 0.9)), url('/images/contact-header.jpg') center/cover no-repeat;"></div>
+    <div class="hero-content" style="padding-top: 100px;">
+        <p class="hero-subtitle">Get in Touch</p>
+        <h1 class="hero-title">Contact Us</h1>
+    </div>
+</section>
+
+
+<section class="contact-section" id="contact" style="padding-top: 40px; padding-bottom: 60px;">
+    <div class="container">
+        <div class="row">
+            <!-- Contact Info -->
+            <div class="col-lg-4" data-aos="fade-right">
+                <div style="background: var(--color-secondary); padding: 40px; border: 1px solid var(--color-border); height: 100%;">
+                    <h3 style="color: var(--color-accent); margin-bottom: 30px; font-family: var(--font-primary);">Contact Information</h3>
+
+                    <div class="mb-4">
+                        <div class="d-flex align-items-start" style="gap: 15px;">
+                            <i class="bi bi-geo-alt-fill" style="color: var(--color-accent); font-size: 1.5rem; margin-top: 5px;"></i>
+                            <div>
+                                <h5 style="color: var(--color-text); margin-bottom: 5px;">Address</h5>
+                                <p style="color: var(--color-text-muted); margin: 0;">10211 Yonge St<br>Richmod Hill, ON L4C 3B3</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="mb-4">
+                        <div class="d-flex align-items-start" style="gap: 15px;">
+                            <i class="bi bi-telephone-fill" style="color: var(--color-accent); font-size: 1.5rem; margin-top: 5px;"></i>
+                            <div>
+                                <h5 style="color: var(--color-text); margin-bottom: 5px;">Phone</h5>
+                                <p style="color: var(--color-text-muted); margin: 0;">+1 (855) 844-8080<br><span style="font-size: 0.85rem;">Reservations & Inquiries</span></p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="mb-4">
+                        <div class="d-flex align-items-start" style="gap: 15px;">
+                            <i class="bi bi-envelope-fill" style="color: var(--color-accent); font-size: 1.5rem; margin-top: 5px;"></i>
+                            <div>
+                                <h5 style="color: var(--color-text); margin-bottom: 5px;">Email</h5>
+                                <p style="color: var(--color-text-muted); margin: 0;">reception&#64;bodycultureclub.ca</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="mb-4">
+                        <div class="d-flex align-items-start" style="gap: 15px;">
+                            <i class="bi bi-clock-fill" style="color: var(--color-accent); font-size: 1.5rem; margin-top: 5px;"></i>
+                            <div>
+                                <h5 style="color: var(--color-text); margin-bottom: 5px;">Hours</h5>
+                                <p style="color: var(--color-text-muted); margin: 0;">
+                                    Mon-Fri: 9AM - 11PM<br>
+                                    Sat: 10AM - 2PM<br>
+                                    Sun: Closed
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <hr style="border-color: var(--color-border); margin: 30px 0;">
+
+                    <h5 style="color: var(--color-text); margin-bottom: 15px;">Follow Us</h5>
+                    <div class="footer-social" style="justify-content: flex-start;">
+                        <a href="#" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+                        @*                             <a href="#" aria-label="Twitter"><i class="bi bi-twitter-x"></i></a>
+                            <a href="#" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+ *@                        </div>
+                </div>
+            </div>
+
+            <!-- Contact Form -->
+            <div class="col-lg-8" data-aos="fade-left">
+                <form id="contactForm" class="reservation-form" style="padding: 50px;">
+                    <h3 style="color: var(--color-accent); margin-bottom: 30px; font-family: var(--font-primary);">Send us a Message</h3>
+
+                    <div class="row">
+                        <div class="col-md-6">
+                            <div class="form-group">
+                                <label class="form-label">Your Name *</label>
+                                <input type="text" class="form-control" name="name" required placeholder="John Doe">
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="form-group">
+                                <label class="form-label">Email Address *</label>
+                                <input type="email" class="form-control" name="email" required placeholder="john&#64;example.com">
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="row">
+                        <div class="col-md-6">
+                            <div class="form-group">
+                                <label class="form-label">Phone Number</label>
+                                <input type="tel" class="form-control" name="phone" placeholder="+1 (555) 000-0000">
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="form-group">
+                                <label class="form-label">Subject *</label>
+                                <select class="form-control" name="subject" required>
+                                    <option value="">Select Subject</option>
+                                    <option value="general">General Inquiry</option>
+                                    <option value="reservation">Reservation Question</option>
+                                    <option value="private">Private Event</option>
+                                    <option value="feedback">Feedback</option>
+                                    <option value="careers">Careers</option>
+                                    <option value="other">Other</option>
+                                </select>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label class="form-label">Your Message *</label>
+                        <textarea class="form-control" name="message" rows="6" required placeholder="How can we help you?"></textarea>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary" style="padding: 15px 50px;">
+                        <i class="bi bi-send" style="margin-right: 10px;"></i>Send Message
+                    </button>
+                </form>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Map Section -->
+<!-- Location Map Section -->
+<section style="padding: 60px 0; background: var(--color-primary);">
+    <div class="container">
+
+        <div style="position: relative;
+                    width: 100%;
+                    height: 400px;
+                    overflow: hidden;
+                    border: 1px solid var(--color-border);">
+
+            <iframe src="https://maps.google.com/maps?q=Body%20Culture%20Club%2C%2010211%20Yonge%20Street%2C%20Richmond%20Hill%2C%20Ontario%2C%20Canada&z=16&output=embed"
+                    width="100%"
+                    height="100%"
+                    style="border: 0;
+                       filter: grayscale(100%) invert(90%) contrast(90%);"
+                    allowfullscreen
+                    loading="lazy"
+                    title="Body Culture Club Location">
+            </iframe>
+
+        </div>
+
+        <div class="text-center mt-4">
+            <a href="https://maps.app.goo.gl/1hzmUsftN1bDsuqSA?g_st=ac"
+               target="_blank"
+               rel="noopener noreferrer"
+               class="btn btn-outline">
+                Get Directions
+            </a>
+        </div>
+
+    </div>
+</section>
+
+
+
+
+@*     <section style="padding: 0;">
+        <div style="width: 100%; height: 400px; background: var(--color-secondary); position: relative;">
+            <iframe 
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3022.1422937950147!2d-73.98731968482413!3d40.75889497932681!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c25855c6480299%3A0x55194ec5a1ae072e!2sTimes%20Square!5e0!3m2!1sen!2sus!4v1620000000000!5m2!1sen!2sus" 
+                width="100%" 
+                height="100%" 
+                style="border:0; filter: grayscale(100%) invert(92%) contrast(83%);" 
+                allowfullscreen="" 
+                loading="lazy"
+                title="BODY CULTURE CLUB Location">
+            </iframe>
+            <div style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); background: var(--color-accent); color: var(--color-primary); padding: 15px 30px; font-family: var(--font-primary); font-size: 1.2rem; pointer-events: none;">
+                BODY CULTURE CLUB
+            </div>
+        </div>
+    </section> *@
+
+@*     <!-- FAQ Section -->
+    <section style="background: var(--color-secondary);">
+        <div class="container">
+            <p class="section-subtitle" data-aos="fade-up">FAQ</p>
+            <h2 class="section-title" data-aos="fade-up" data-aos-delay="100">Frequently Asked Questions</h2>
+            
+            <div class="row mt-5 justify-content-center">
+                <div class="col-lg-8">
+                    <div class="accordion" id="faqAccordion" data-aos="fade-up" data-aos-delay="200">
+                        <div class="accordion-item" style="background: transparent; border: 1px solid var(--color-border); margin-bottom: 15px;">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq1" style="background: transparent; color: var(--color-text); box-shadow: none;">
+                                    Do you accommodate dietary restrictions?
+                                </button>
+                            </h2>
+                            <div id="faq1" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body" style="color: var(--color-text-muted);">
+                                    Absolutely. We offer vegetarian, vegan, and gluten-free options. Please inform us of any allergies or dietary requirements when making your reservation, and our chef will be happy to accommodate your needs.
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="accordion-item" style="background: transparent; border: 1px solid var(--color-border); margin-bottom: 15px;">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq2" style="background: transparent; color: var(--color-text); box-shadow: none;">
+                                    What is the dress code?
+                                </button>
+                            </h2>
+                            <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body" style="color: var(--color-text-muted);">
+                                    We maintain a smart casual to formal dress code. We kindly ask that guests refrain from wearing athletic wear, flip-flops, or overly casual attire to maintain the elegant atmosphere of our restaurant.
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="accordion-item" style="background: transparent; border: 1px solid var(--color-border); margin-bottom: 15px;">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq3" style="background: transparent; color: var(--color-text); box-shadow: none;">
+                                    Can I host a private event at BODY CULTURE CLUB?
+                                </button>
+                            </h2>
+                            <div id="faq3" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body" style="color: var(--color-text-muted);">
+                                    Yes, we offer private dining rooms for events ranging from 8 to 50 guests. Our events team will work with you to create a customized menu and experience. Contact us for more details.
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="accordion-item" style="background: transparent; border: 1px solid var(--color-border); margin-bottom: 15px;">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq4" style="background: transparent; color: var(--color-text); box-shadow: none;">
+                                    Is there parking available?
+                                </button>
+                            </h2>
+                            <div id="faq4" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body" style="color: var(--color-text-muted);">
+                                    We offer valet parking for dinner guests. There are also several public parking garages within walking distance of the restaurant.
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="accordion-item" style="background: transparent; border: 1px solid var(--color-border);">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq5" style="background: transparent; color: var(--color-text); box-shadow: none;">
+                                    Do you offer gift cards?
+                                </button>
+                            </h2>
+                            <div id="faq5" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body" style="color: var(--color-text-muted);">
+                                    Yes, gift cards are available for purchase in any denomination. They can be purchased at the restaurant or ordered by phone for mailing.
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+ *@

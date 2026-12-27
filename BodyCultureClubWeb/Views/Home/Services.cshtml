@@ -1,0 +1,256 @@
+﻿@{
+    ViewData["Title"] = "Services";
+    var heroImage = Url.Content("~/images/services_header.jpg");
+}
+
+<!-- Page Header -->
+<section class="hero" style="min-height: 60vh;">
+    <div class="hero-bg" style="background: linear-gradient(rgba(10, 10, 10, 0.58), rgba(10, 10, 10, 0.80)), url('@heroImage') center/cover no-repeat;"></div>
+    <div class="hero-content" style="padding-top: 100px;">
+        <p class="hero-subtitle">Movement. Restoration. Ritual.</p>
+        <h1 class="hero-title">Our Services</h1>
+        <p class="hero-description">Thoughtfully curated experiences for the body and mind.</p>
+    </div>
+</section>
+
+<!-- Services Navigation -->
+<section aria-label="Service categories" style="padding: 40px 0; background: var(--color-secondary); border-bottom: 1px solid var(--color-border);">
+    <div class="container">
+        <div class="row">
+            <div class="col-12">
+                <ul class="nav nav-pills justify-content-center flex-wrap" id="menuTab" role="tablist" aria-label="Browse services">
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link active btn btn-outline" id="massage-tab" data-bs-toggle="pill" data-bs-target="#massage" type="button" role="tab" aria-controls="massage" aria-selected="true" style="margin: 5px;">Massage &amp; Bodywork</button>
+                    </li>
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link btn btn-outline" id="hydrotherapy-tab" data-bs-toggle="pill" data-bs-target="#hydrotherapy" type="button" role="tab" aria-controls="hydrotherapy" aria-selected="false" style="margin: 5px;">Hydrotherapy</button>
+                    </li>
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link btn btn-outline" id="thermal-tab" data-bs-toggle="pill" data-bs-target="#thermal" type="button" role="tab" aria-controls="thermal" aria-selected="false" style="margin: 5px;">Thermal Experience</button>
+                    </li>
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link btn btn-outline" id="rituals-tab" data-bs-toggle="pill" data-bs-target="#rituals" type="button" role="tab" aria-controls="rituals" aria-selected="false" style="margin: 5px;">Wellness Rituals</button>
+                    </li>
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link btn btn-outline" id="movement-tab" data-bs-toggle="pill" data-bs-target="#movement" type="button" role="tab" aria-controls="movement" aria-selected="false" style="margin: 5px;">Movement &amp; Mindfulness</button>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Services Content -->
+<section style="background: var(--color-primary);">
+    <div class="container">
+        <div class="tab-content" id="menuTabContent">
+
+            <!-- Massage &amp; Bodywork -->
+            <div class="tab-pane fade show active" id="massage" role="tabpanel" aria-labelledby="massage-tab" tabindex="0">
+                <div class="row">
+                    <div class="col-lg-6">
+                        <div class="menu-category" data-aos="fade-right">
+                            <h3 class="menu-category-title">Registered Massage Therapy</h3>
+
+                            <div class="menu-item">
+                                <div class="menu-item-info">
+                                    <h4>Registered Massage Therapy</h4>
+                                    <p>Individualized therapeutic massage with a Registered Massage Therapist, tailored to your needs and treatment goals.</p>
+                                </div>
+                            </div>
+
+                            <div class="menu-item">
+                                <div class="menu-item-info">
+                                    <h4>Deep Tissue Massage</h4>
+                                    <p>Focused bodywork addressing areas of muscular tension with pressure adapted to your comfort.</p>
+                                </div>
+                            </div>
+
+                            <div class="menu-item">
+                                <div class="menu-item-info">
+                                    <h4>Ashiatsu — Barefoot Massage <span class="menu-badge">Signature</span></h4>
+                                    <p>Long, flowing strokes and controlled barefoot pressure delivered using overhead support bars.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-6">
+                        <div class="menu-category" data-aos="fade-left">
+                            <h3 class="menu-category-title">Specialized Bodywork</h3>
+
+                            <div class="menu-item">
+                                <div class="menu-item-info">
+                                    <h4>Myofascial Face &amp; Neck Therapy</h4>
+                                    <p>Gentle, focused manual techniques for the face, jaw and neck.</p>
+                                </div>
+                            </div>
+
+                            <div class="menu-item">
+                                <div class="menu-item-info">
+                                    <h4>Assisted Stretch Therapy</h4>
+                                    <p>Guided stretching and supported movement tailored to your mobility and comfort.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Hydrotherapy -->
+            <div class="tab-pane fade" id="hydrotherapy" role="tabpanel" aria-labelledby="hydrotherapy-tab" tabindex="0">
+                <div class="row">
+                    <div class="col-lg-6">
+                        <div class="menu-category">
+                            <h3 class="menu-category-title">Immersion Therapy</h3>
+
+                            <div class="menu-item">
+                                <div class="menu-item-info">
+                                    <h4>HydroRestore — Underwater Massage <span class="menu-badge">Signature</span></h4>
+                                    <p>A warm-water immersion treatment with targeted underwater massage delivered by a therapist using a water jet.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-6">
+                        <div class="menu-category">
+                            <h3 class="menu-category-title">Water Jet Therapy</h3>
+
+                            <div class="menu-item">
+                                <div class="menu-item-info">
+                                    <h4>HydroRevive — Charcot Method <span class="menu-badge">Signature</span></h4>
+                                    <p>An invigorating European hydrotherapy tradition using directed water jets for a distinctive sensory experience.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Thermal Experience -->
+            <div class="tab-pane fade" id="thermal" role="tabpanel" aria-labelledby="thermal-tab" tabindex="0">
+                <div class="row">
+                    <div class="col-lg-6">
+                        <div class="menu-category">
+                            <h3 class="menu-category-title">Thermal Bathing</h3>
+
+                            <div class="menu-item">
+                                <div class="menu-item-info">
+                                    <h4>The Thermal Experience</h4>
+                                    <p>A self-paced journey through sauna, steam, cold plunges and periods of rest.</p>
+                                </div>
+                            </div>
+
+                            <div class="menu-item">
+                                <div class="menu-item-info">
+                                    <h4>Amber — Sauna</h4>
+                                    <p>Dry heat in a tranquil, warm environment inspired by traditional sauna culture.</p>
+                                </div>
+                            </div>
+
+                            <div class="menu-item">
+                                <div class="menu-item-info">
+                                    <h4>Steam Room</h4>
+                                    <p>Enveloping warmth and humidity for a quiet moment of relaxation.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-6">
+                        <div class="menu-category">
+                            <h3 class="menu-category-title">Cold &amp; Rest</h3>
+
+                            <div class="menu-item">
+                                <div class="menu-item-info">
+                                    <h4>Cold Plunge</h4>
+                                    <p>A brief cold-water immersion experience to complement thermal bathing, where appropriate.</p>
+                                </div>
+                            </div>
+
+                            <div class="menu-item">
+                                <div class="menu-item-info">
+                                    <h4>Social &amp; Tea Lounge</h4>
+                                    <p>A welcoming space to pause, enjoy tea and unwind between thermal experiences.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Wellness Rituals -->
+            <div class="tab-pane fade" id="rituals" role="tabpanel" aria-labelledby="rituals-tab" tabindex="0">
+                <div class="row">
+                    <div class="col-lg-6">
+                        <div class="menu-category">
+                            <h3 class="menu-category-title">Bathing Rituals</h3>
+
+                            <div class="menu-item">
+                                <div class="menu-item-info">
+                                    <h4>Nova Soma — Hammam Ritual <span class="menu-badge">Signature</span></h4>
+                                    <p>An ancient bathing ritual combining warmth, gentle exfoliation and soft, enveloping soap foam.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-6">
+                        <div class="menu-category">
+                            <h3 class="menu-category-title">Restorative Rituals</h3>
+
+                            <div class="menu-item">
+                                <div class="menu-item-info">
+                                    <h4>Shirodhara — The Art of Stillness</h4>
+                                    <p>A traditional Ayurvedic-inspired ritual featuring a gentle stream of warm oil flowing over the forehead.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Movement &amp; Mindfulness -->
+            <div class="tab-pane fade" id="movement" role="tabpanel" aria-labelledby="movement-tab" tabindex="0">
+                <div class="row">
+                    <div class="col-lg-6">
+                        <div class="menu-category">
+                            <h3 class="menu-category-title">Reformer Pilates</h3>
+
+                            <div class="menu-item">
+                                <div class="menu-item-info">
+                                    <h4>Reformer Pilates</h4>
+                                    <p>Purposeful, guided movement using reformer equipment, with an emphasis on control, strength and mobility.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-6">
+                        <div class="menu-category">
+                            <h3 class="menu-category-title">Mind &amp; Body</h3>
+
+                            <div class="menu-item">
+                                <div class="menu-item-info">
+                                    <h4>Yoga</h4>
+                                    <p>Intentional movement, breath and stillness in a calm, focused studio environment.</p>
+                                </div>
+                            </div>
+
+                            <div class="menu-item">
+                                <div class="menu-item-info">
+                                    <h4>Meditation &amp; Breathwork</h4>
+                                    <p>Guided practices that create space for reflection, awareness and relaxation.</p>
+                                </div>
+                            </div>
+
+                            <div class="menu-item">
+                                <div class="menu-item-info">
+                                    <h4>Sound Healing</h4>
+                                    <p>An immersive sound experience inviting stillness and quiet reflection.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+

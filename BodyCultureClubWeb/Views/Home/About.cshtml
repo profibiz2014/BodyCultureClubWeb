@@ -1,0 +1,174 @@
+@{
+    ViewData["Title"] = "About Us";
+
+    var heroImage = Url.Content("~/images/about-hero.jpg");
+    var storyImage = Url.Content("~/images/thermal-experience.jpg");
+    var movementImage = Url.Content("~/images/about-movement.jpg");
+    var bodyworkImage = Url.Content("~/images/ashiatsu.jpg");
+    var hydrotherapyImage = Url.Content("~/images/hydrorestore.jpg");
+    var charcotImage = Url.Content("~/images/hydrorevive.jpg");
+    var ritualImage = Url.Content("~/images/nova-soma.jpg");
+    var stillnessImage = Url.Content("~/images/shirodhara.jpg");
+}
+
+<!-- Page Header -->
+<section class="hero" style="min-height: 60vh;">
+    <div class="hero-bg" style="background: linear-gradient(rgba(10, 10, 10, 0.48), rgba(10, 10, 10, 0.78)), url('@heroImage') center/cover no-repeat;"></div>
+    <div class="hero-content" style="padding-top: 100px;">
+        <p class="hero-subtitle">Our Story</p>
+        <h1 class="hero-title">About Body Culture Club</h1>
+        <p class="hero-text">Where science meets the art of wellbeing.</p>
+    </div>
+</section>
+
+
+<!-- Our Story: introductory text carried over from Index.cshtml -->
+<section class="about-section" id="about" style="padding-top: 40px; padding-bottom: 60px;">
+    <div class="container">
+        <div class="row align-items-center g-4">
+            <div class="col-lg-6" data-aos="fade-right">
+                <div class="about-image">
+                    <img src="@storyImage" alt="An amber-lit sauna and cold-water immersion setting, illustrating thermal bathing" style="width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover;" loading="lazy">
+                </div>
+            </div>
+            <div class="col-lg-6" data-aos="fade-left">
+                <div class="about-content">
+                    <p class="section-subtitle text-start">Our Story</p>
+                    <h2 class="section-title text-start">A Culture of Wellbeing</h2>
+                    <p align="justify">
+                        Body Culture Club was founded on the belief that caring for the body is not an indulgence, but an essential part of living well. Inspired by ancient bathing traditions, contemporary movement science and the therapeutic power of touch, we bring together practices that nurture physical, mental and emotional wellbeing. Through therapeutic massage, hydrotherapy, thermal rituals, mindful movement and intentional rest, we offer an integrated approach to restoration and vitality. Our philosophy extends beyond conventional wellness, creating a space where movement and stillness, strength and recovery, and individual wellbeing and human connection exist in harmony.
+                    </p>
+                    <p>
+                        Behind this vision is Iryna Monchak, RMT, whose decade of clinical experience and passion for traditional European bathing rituals inspired the creation of Body Culture Club, where science meets the art of wellbeing.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Philosophy Section -->
+<section style="background: var(--color-secondary);">
+    <div class="container">
+        <div class="row align-items-center flex-row-reverse g-4">
+            <div class="col-lg-6" data-aos="fade-left">
+                <div class="about-image">
+                    <img src="@hydrotherapyImage" alt="A warm-water immersion bath illustrating restoration and hydrotherapy" style="width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover;" loading="lazy">
+                </div>
+            </div>
+            <div class="col-lg-6" data-aos="fade-right">
+                <div class="about-content">
+                    <p class="section-subtitle text-start">Our Philosophy</p>
+                    <h2 class="section-title text-start">Move with Intention. Restore with Purpose.</h2>
+                    <p>
+                        We believe that caring for the body is about understanding it, listening to it and making time
+                        for both movement and recovery. Wellbeing is not measured by performance or perfection,
+                        but by our ability to feel connected to the way we move, rest and live.
+                    </p>
+                    <p>
+                        Our approach brings together the principles of exercise and movement science, individualized
+                        therapeutic bodywork and time-honoured rituals. Reformer Pilates and mindful movement build
+                        awareness through purposeful practice, while hydrotherapy, thermal bathing and moments of
+                        stillness invite a slower, more restorative rhythm.
+                    </p>
+                    <p>
+                        Each experience can be enjoyed on its own or as part of a broader wellbeing practice.
+                        We encourage a thoughtful relationship with the body, guided by individual comfort,
+                        personal needs and respect for its natural rhythms.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Founder Section -->
+<section>
+    <div class="container">
+        <div class="row align-items-center g-4">
+            <div class="col-lg-5" data-aos="fade-right">
+                <div class="about-image">
+                    <!-- Replace this treatment-room illustration with an approved founder portrait if desired. -->
+                    <img src="@bodyworkImage" alt="An Ashiatsu treatment room with overhead support bars, illustrating therapeutic bodywork" style="width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover;" loading="lazy">
+                </div>
+            </div>
+            <div class="col-lg-7" data-aos="fade-left">
+                <div class="about-content">
+                    <p class="section-subtitle text-start">Our Founder</p>
+                    <h2 class="section-title text-start">Iryna Monchak, RMT</h2>
+                    <p style="color: var(--color-accent);">
+                        Founder of Body Culture Club &middot; Bachelor of Exercise and Sports Science
+                    </p>
+                    <p>
+                        A graduate of the University of Sydney in Exercise and Sports Science, Iryna brings over
+                        a decade of experience in therapeutic bodywork and a background in the study of human
+                        movement to Body Culture Club.
+                    </p>
+                    <p>
+                        Her clinical experience as a Registered Massage Therapist, longstanding practice of Ashiatsu
+                        and interest in traditional European hydrotherapy and bathing cultures shaped the concept
+                        of a dedicated space where therapeutic care, movement and restoration belong together.
+                    </p>
+                    <p>
+                        Body Culture Club reflects her belief that wellbeing should be part of everyday life:
+                        a meaningful, sustainable practice grounded in knowledge, intention and respect for the body.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- The Body Culture Club Approach -->
+<section class="specialties-section" style="background: var(--color-secondary);">
+    <div class="container">
+        <p class="section-subtitle" data-aos="fade-up">Our Approach</p>
+        <h2 class="section-title" data-aos="fade-up" data-aos-delay="100">The Art of Caring for the Body</h2>
+
+        <div class="row mt-5">
+            <div class="col-lg-4 col-md-6 mb-4" data-aos="fade-up" data-aos-delay="200">
+                <div class="specialty-card">
+                    <img src="@charcotImage" alt="Hydrotherapy water jets illustrating a therapeutic water experience" loading="lazy">
+                    <div class="specialty-overlay">
+                        <h3 class="specialty-title">Therapeutic Care</h3>
+                        <p class="specialty-desc">Registered massage therapy, Ashiatsu and distinctive hydrotherapy experiences.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-4 col-md-6 mb-4" data-aos="fade-up" data-aos-delay="300">
+                <div class="specialty-card">
+                    <img src="@movementImage" alt="Reformer Pilates equipment in an uncluttered studio" loading="lazy">
+                    <div class="specialty-overlay">
+                        <h3 class="specialty-title">Intelligent Movement</h3>
+                        <p class="specialty-desc">Reformer Pilates and mindful movement with an emphasis on awareness, strength and control.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-4 col-md-6 mb-4" data-aos="fade-up" data-aos-delay="400">
+                <div class="specialty-card">
+                    <img src="@ritualImage" alt="Traditional hammam foam ritual on a heated stone table" loading="lazy">
+                    <div class="specialty-overlay">
+                        <h3 class="specialty-title">Restoration &amp; Ritual</h3>
+                        <p class="specialty-desc">Sauna, steam, cold-water immersion, hammam and rituals that make space for intentional rest.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Invitation -->
+<section style="background: linear-gradient(rgba(10, 10, 10, 0.65), rgba(10, 10, 10, 0.88)), url('@stillnessImage') center/cover no-repeat;">
+    <div class="container text-center" data-aos="fade-up">
+        <h2 class="section-title">Make Wellbeing Part of Your Life</h2>
+        <p style="max-width: 640px; margin: 0 auto 32px; color: var(--color-text);">
+            Discover a thoughtful approach to movement, therapeutic care and restoration at Body Culture Club.
+        </p>
+        <div class="d-flex flex-wrap justify-content-center gap-3">
+            <a href="/Home/Services" class="btn btn-outline">Explore Our Services</a>
+            <a href="/Home/Reservations" class="btn btn-primary">Book Your Experience</a>
+        </div>
+    </div>
+</section>

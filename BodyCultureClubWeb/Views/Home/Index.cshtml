@@ -1,0 +1,475 @@
+@{
+    ViewData["Title"] = "Home";
+}
+
+<!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-bg"></div>
+        <div class="hero-content">
+            <p class="hero-subtitle">Welcome to Holistic Excellence</p>
+            <h1 class="hero-title">
+                BODY CULTURE CLUB
+                <span>Wellness & Recovery Sanctuary</span>
+            </h1>
+            <p class="hero-text">
+            Indulge in a restorative mind-and-body journey where every session restores balance, and every visit becomes a cherished ritual.
+        </p>
+            <div class="hero-buttons">
+                <a href="/Home/Reservations" class="btn btn-primary">Book</a>
+                <a href="/Home/Menu" class="btn btn-outline">Our Services</a>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <span>Scroll</span>
+            <div class="scroll-line"></div>
+        </div>
+    </section>
+
+<!-- About Section -->
+
+<section class="about-section" id="about">
+    <div class="container">
+        <div class="row align-items-center g-4">
+            <div class="col-lg-6" data-aos="fade-right">
+                <div class="about-image">
+                    <img src="@Url.Content("~/images/home-welcome.jpg")"
+                         alt="A peaceful wellness lounge with warm light, stone arches and a tea setting"
+                         loading="lazy"
+                         style="width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover;">
+                </div>
+            </div>
+            <div class="col-lg-6" data-aos="fade-left">
+                <div class="about-content">
+                    <p class="section-subtitle text-start">Welcome to Body Culture Club</p>
+                    <h2 class="section-title text-start">Move. Restore. Reconnect.</h2>
+                    <p align="justify">
+                        Body Culture Club is a sanctuary for movement, therapeutic care and restoration in Richmond Hill.
+                        From Reformer Pilates and registered massage therapy to hydrotherapy and thermal bathing,
+                        our experiences invite you to reconnect with your body at your own pace.
+                    </p>
+                    <p>
+                        Come for an individual treatment, a movement class or a quiet moment away from the everyday.
+                        This is a space to make time for yourself and cultivate your own culture of wellbeing.
+                    </p>
+                    <a href="/Home/About" class="btn btn-outline mt-4">Discover Our Story</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+
+    <!-- Menu Preview Section -->
+    @* <section class="menu-preview" id="menu">
+        <div class="container">
+            <p class="section-subtitle" data-aos="fade-up">Culinary Delights</p>
+            <h2 class="section-title" data-aos="fade-up" data-aos-delay="100">From Our Menu</h2>
+            
+            <div class="row">
+                <div class="col-lg-6" data-aos="fade-right">
+                    <div class="menu-category">
+                        <h3 class="menu-category-title">Appetizers</h3>
+                        
+                        <div class="menu-item">
+                            <div class="menu-item-info">
+                                <h4>Seared Foie Gras <span class="menu-badge">Chef's Choice</span></h4>
+                                <p>With fig compote and brioche</p>
+                            </div>
+                            <span class="menu-item-price">$42</span>
+                        </div>
+                        
+                        <div class="menu-item">
+                            <div class="menu-item-info">
+                                <h4>Tuna Tartare</h4>
+                                <p>Avocado, sesame, yuzu dressing</p>
+                            </div>
+                            <span class="menu-item-price">$38</span>
+                        </div>
+                        
+                        <div class="menu-item">
+                            <div class="menu-item-info">
+                                <h4>Burrata Salad</h4>
+                                <p>Heirloom tomatoes, basil oil, aged balsamic</p>
+                            </div>
+                            <span class="menu-item-price">$28</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-6" data-aos="fade-left">
+                    <div class="menu-category">
+                        <h3 class="menu-category-title">Main Courses</h3>
+                        
+                        <div class="menu-item">
+                            <div class="menu-item-info">
+                                <h4>Dry-Aged Ribeye <span class="menu-badge">Popular</span></h4>
+                                <p>45-day aged, bone marrow butter, roasted garlic</p>
+                            </div>
+                            <span class="menu-item-price">$85</span>
+                        </div>
+                        
+                        <div class="menu-item">
+                            <div class="menu-item-info">
+                                <h4>Pan-Seared Duck</h4>
+                                <p>Cherry gastrique, confit leg, wild rice</p>
+                            </div>
+                            <span class="menu-item-price">$68</span>
+                        </div>
+                        
+                        <div class="menu-item">
+                            <div class="menu-item-info">
+                                <h4>Rack of Lamb</h4>
+                                <p>Herb crust, ratatouille, lamb jus</p>
+                            </div>
+                            <span class="menu-item-price">$72</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="text-center mt-5" data-aos="fade-up">
+                <a href="/Home/Menu" class="btn btn-outline">Explore Full Menu</a>
+            </div>
+        </div>
+    </section> *@
+
+    <!-- Reservation Section -->
+@*     <section class="reservation-section" id="reservation">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-5" data-aos="fade-right">
+                    <p class="section-subtitle text-start">Reservations</p>
+                    <h2 class="section-title text-start">Book Your Experience</h2>
+                    <p class="mt-4" style="color: var(--color-text-muted);">
+                        Secure your table at BODY CULTURE CLUB and prepare for an unforgettable evening. 
+                        For parties larger than 8 guests, please contact us directly for private dining options.
+                    </p>
+                    
+                    <div class="mt-5">
+                        <p style="color: var(--color-accent); margin-bottom: 20px;">Opening Hours</p>
+                        <p style="color: var(--color-text-muted);">
+                            <strong style="color: var(--color-text);">Monday - Thursday:</strong> 5:00 PM - 10:00 PM<br>
+                            <strong style="color: var(--color-text);">Friday - Saturday:</strong> 5:00 PM - 11:00 PM<br>
+                            <strong style="color: var(--color-text);">Sunday:</strong> 4:00 PM - 9:00 PM
+                        </p>
+                    </div>
+                    
+                    <div class="mt-4">
+                        <p style="color: var(--color-text-muted);">
+                            <i class="bi bi-telephone-fill" style="color: var(--color-accent); margin-right: 10px;"></i>
+                            +1 (555) 123-4567
+                        </p>
+                        <p style="color: var(--color-text-muted);">
+                            <i class="bi bi-envelope-fill" style="color: var(--color-accent); margin-right: 10px;"></i>
+                            reservations&#64;bodycultureclub.com
+                        </p>
+                    </div>
+                </div>
+                
+                <div class="col-lg-7" data-aos="fade-left">
+                    <form class="reservation-form" id="reservationForm">
+                        <div class="row">
+                            <div class="col-md-6">
+                                <div class="form-group">
+                                    <label class="form-label">Full Name</label>
+                                    <input type="text" class="form-control" name="name" required placeholder="John Doe">
+                                </div>
+                            </div>
+                            <div class="col-md-6">
+                                <div class="form-group">
+                                    <label class="form-label">Phone Number</label>
+                                    <input type="tel" class="form-control" name="phone" required placeholder="+1 (555) 000-0000">
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="row">
+                            <div class="col-md-6">
+                                <div class="form-group">
+                                    <label class="form-label">Date</label>
+                                    <input type="date" class="form-control" name="date" required>
+                                </div>
+                            </div>
+                            <div class="col-md-6">
+                                <div class="form-group">
+                                    <label class="form-label">Time</label>
+                                    <select class="form-control" name="time" required>
+                                        <option value="">Select Time</option>
+                                        <option value="17:00">5:00 PM</option>
+                                        <option value="17:30">5:30 PM</option>
+                                        <option value="18:00">6:00 PM</option>
+                                        <option value="18:30">6:30 PM</option>
+                                        <option value="19:00">7:00 PM</option>
+                                        <option value="19:30">7:30 PM</option>
+                                        <option value="20:00">8:00 PM</option>
+                                        <option value="20:30">8:30 PM</option>
+                                        <option value="21:00">9:00 PM</option>
+                                    </select>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="row">
+                            <div class="col-md-6">
+                                <div class="form-group">
+                                    <label class="form-label">Guests</label>
+                                    <select class="form-control" name="guests" required>
+                                        <option value="">Number of Guests</option>
+                                        <option value="1">1 Person</option>
+                                        <option value="2">2 People</option>
+                                        <option value="3">3 People</option>
+                                        <option value="4">4 People</option>
+                                        <option value="5">5 People</option>
+                                        <option value="6">6 People</option>
+                                        <option value="7">7 People</option>
+                                        <option value="8">8 People</option>
+                                    </select>
+                                </div>
+                            </div>
+                            <div class="col-md-6">
+                                <div class="form-group">
+                                    <label class="form-label">Occasion (Optional)</label>
+                                    <select class="form-control" name="occasion">
+                                        <option value="">Select Occasion</option>
+                                        <option value="birthday">Birthday</option>
+                                        <option value="anniversary">Anniversary</option>
+                                        <option value="business">Business Dinner</option>
+                                        <option value="date">Date Night</option>
+                                        <option value="other">Other</option>
+                                    </select>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label class="form-label">Special Requests</label>
+                            <textarea class="form-control" name="requests" rows="3" placeholder="Any dietary restrictions or special requests..."></textarea>
+                        </div>
+                        
+                        <button type="submit" class="btn btn-primary w-100">Confirm Reservation</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section> *@
+
+    <!-- Testimonials Section -->
+    @* <section class="testimonials-section" id="testimonials">
+        <div class="container">
+            <p class="section-subtitle" data-aos="fade-up">Testimonials</p>
+            <h2 class="section-title" data-aos="fade-up" data-aos-delay="100">What Our Guests Say</h2>
+            
+            <div class="swiper testimonials-slider mt-5" data-aos="fade-up" data-aos-delay="200">
+                <div class="swiper-wrapper">
+                    <div class="swiper-slide">
+                        <div class="testimonial-card">
+                            <p class="testimonial-text">
+                                "An absolutely transcendent dining experience. The attention to detail in every dish 
+                                is remarkable. Chef Sterling has created something truly special here."
+                            </p>
+                            <h3 class="testimonial-author">James Mitchell</h3>
+                            <p class="testimonial-role">Food Critic, Gourmet Magazine</p>
+                        </div>
+                    </div>
+                    
+                    <div class="swiper-slide">
+                        <div class="testimonial-card">
+                            <p class="testimonial-text">
+                                "We celebrated our anniversary at BODY CULTURE CLUB and it exceeded every expectation. 
+                                The service was impeccable and the Wagyu steak was the best I've ever had."
+                            </p>
+                            <h3 class="testimonial-author">Sarah & Michael Chen</h3>
+                            <p class="testimonial-role">Regular Guests</p>
+                        </div>
+                    </div>
+                    
+                    <div class="swiper-slide">
+                        <div class="testimonial-card">
+                            <p class="testimonial-text">
+                                "From the moment you walk in, you know you're in for something extraordinary. 
+                                The wine pairing was perfect and the ambiance is unmatched in the city."
+                            </p>
+                            <h3 class="testimonial-author">Robert Anderson</h3>
+                            <p class="testimonial-role">Wine Enthusiast</p>
+                        </div>
+                    </div>
+                    
+                    <div class="swiper-slide">
+                        <div class="testimonial-card">
+                            <p class="testimonial-text">
+                                "I've dined at Michelin-starred restaurants around the world, and BODY CULTURE CLUB 
+                                stands proudly among the best. A true gem of culinary artistry."
+                            </p>
+                            <h3 class="testimonial-author">Isabella Romano</h3>
+                            <p class="testimonial-role">Travel & Lifestyle Blogger</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="swiper-pagination"></div>
+                <div class="swiper-button-next"></div>
+                <div class="swiper-button-prev"></div>
+            </div>
+        </div>
+    </section> *@
+
+    <!-- Gallery Section -->
+    @* <section class="gallery-section" id="gallery">
+        <div class="container">
+            <p class="section-subtitle" data-aos="fade-up">Gallery</p>
+            <h2 class="section-title" data-aos="fade-up" data-aos-delay="100">Visual Journey</h2>
+            
+            <div class="row g-3 mt-4">
+                <div class="col-md-4 col-6" data-aos="zoom-in" data-aos-delay="200">
+                    <div class="gallery-item">
+                        <img src="https://kimi-web-img.moonshot.cn/img/media.istockphoto.com/aafdce08f683cac991440c4b8a28eca03e35a663.jpg" alt="Gourmet Steak">
+                        <div class="gallery-overlay">
+                            <div class="gallery-icon">
+                                <i class="bi bi-plus-lg"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-md-4 col-6" data-aos="zoom-in" data-aos-delay="300">
+                    <div class="gallery-item">
+                        <img src="https://kimi-web-img.moonshot.cn/img/bostonharborhotel-cdn.zambezimarketing.io/a9352518ef41b5cfe29c9af8078cff5a4c3fa50e.jpeg" alt="Elegant Bar">
+                        <div class="gallery-overlay">
+                            <div class="gallery-icon">
+                                <i class="bi bi-plus-lg"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-md-4 col-6" data-aos="zoom-in" data-aos-delay="400">
+                    <div class="gallery-item">
+                        <img src="https://i0.wp.com/www.ahoymatey.blog/wp-content/uploads/2025/01/fine-dining-food-plating.jpg" alt="Fine Dining Plate">
+                        <div class="gallery-overlay">
+                            <div class="gallery-icon">
+                                <i class="bi bi-plus-lg"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-md-4 col-6" data-aos="zoom-in" data-aos-delay="500">
+                    <div class="gallery-item">
+                        <img src="https://kimi-web-img.moonshot.cn/img/oltdesign.com/4abab9a9338d9669859e72be9757954b49ddcba7.jpg" alt="Wine Cellar">
+                        <div class="gallery-overlay">
+                            <div class="gallery-icon">
+                                <i class="bi bi-plus-lg"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-md-4 col-6" data-aos="zoom-in" data-aos-delay="600">
+                    <div class="gallery-item">
+                        <img src="https://kimi-web-img.moonshot.cn/img/www.fourseasons.com/5433aad88c5cb7567ca458e94d1197876dbdf6d5.jpg" alt="Private Dining">
+                        <div class="gallery-overlay">
+                            <div class="gallery-icon">
+                                <i class="bi bi-plus-lg"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-md-4 col-6" data-aos="zoom-in" data-aos-delay="700">
+                    <div class="gallery-item">
+                        <img src="https://kimi-web-img.moonshot.cn/img/static.wixstatic.com/6786b17c9267fef5b76d684dc941bb0c580229be.png" alt="Restaurant Interior">
+                        <div class="gallery-overlay">
+                            <div class="gallery-icon">
+                                <i class="bi bi-plus-lg"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="text-center mt-5" data-aos="fade-up">
+                <a href="/Home/Gallery" class="btn btn-outline">View Full Gallery</a>
+            </div>
+        </div>
+    </section> *@
+
+    <!-- Blog Preview Section -->
+    @* <section class="blog-section" id="blog">
+        <div class="container">
+            <p class="section-subtitle" data-aos="fade-up">Latest News</p>
+            <h2 class="section-title" data-aos="fade-up" data-aos-delay="100">From Our Blog</h2>
+            
+            <div class="row mt-5">
+                <div class="col-md-4" data-aos="fade-up" data-aos-delay="200">
+                    <article class="blog-card">
+                        <div class="blog-image">
+                            <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Chef Cooking">
+                            <div class="blog-date">
+                                <span class="day">15</span>
+                                <span class="month">Feb</span>
+                            </div>
+                        </div>
+                        <div class="blog-content">
+                            <span class="blog-category">Culinary Arts</span>
+                            <h3 class="blog-title">The Art of Plating: A Chef's Perspective</h3>
+                            <p class="blog-excerpt">
+                                Discover the philosophy behind our visual presentation and how we transform 
+                                each plate into a canvas...
+                            </p>
+                            <a href="/Home/Blog" class="read-more">
+                                Read More <i class="bi bi-arrow-right"></i>
+                            </a>
+                        </div>
+                    </article>
+                </div>
+                
+                <div class="col-md-4" data-aos="fade-up" data-aos-delay="300">
+                    <article class="blog-card">
+                        <div class="blog-image">
+                            <img src="https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Wine Selection">
+                            <div class="blog-date">
+                                <span class="day">08</span>
+                                <span class="month">Feb</span>
+                            </div>
+                        </div>
+                        <div class="blog-content">
+                            <span class="blog-category">Wine & Dine</span>
+                            <h3 class="blog-title">Winter Wine Collection 2024</h3>
+                            <p class="blog-excerpt">
+                                Explore our sommelier's selection of the finest winter wines, 
+                                perfectly paired with our seasonal menu...
+                            </p>
+                            <a href="/Home/Blog" class="read-more">
+                                Read More <i class="bi bi-arrow-right"></i>
+                            </a>
+                        </div>
+                    </article>
+                </div>
+                
+                <div class="col-md-4" data-aos="fade-up" data-aos-delay="400">
+                    <article class="blog-card">
+                        <div class="blog-image">
+                            <img src="https://images.unsplash.com/photo-1559339352-11d035aa65de?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Restaurant Event">
+                            <div class="blog-date">
+                                <span class="day">01</span>
+                                <span class="month">Feb</span>
+                            </div>
+                        </div>
+                        <div class="blog-content">
+                            <span class="blog-category">Events</span>
+                            <h3 class="blog-title">Valentine's Day Special Menu</h3>
+                            <p class="blog-excerpt">
+                                Join us for an unforgettable evening of romance, featuring 
+                                an exclusive 7-course tasting menu...
+                            </p>
+                            <a href="/Home/Blog" class="read-more">
+                                Read More <i class="bi bi-arrow-right"></i>
+                            </a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </div>
+    </section> *@
+

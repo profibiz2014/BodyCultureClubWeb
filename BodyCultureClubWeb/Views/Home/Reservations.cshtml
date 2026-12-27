@@ -1,0 +1,253 @@
+@{
+    ViewData["Title"] = "Reservations";
+}
+
+<!-- Page Header -->
+    <section class="hero" style="min-height: 50vh;">
+        <div class="hero-bg" style="background: linear-gradient(rgba(10, 10, 10, 0.8), rgba(10, 10, 10, 0.9)), url('https://images.unsplash.com/photo-1514362545857-3bc16c4c7d1b?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80') center/cover no-repeat;"></div>
+        <div class="hero-content" style="padding-top: 100px;">
+            <p class="hero-subtitle">Book Your Experience</p>
+            <h1 class="hero-title">Reservations</h1>
+        </div>
+    </section>
+
+    <!-- Reservation Section -->
+    <section class="reservation-section">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4" data-aos="fade-right">
+                    <div style="position: sticky; top: 100px;">
+                        <p class="section-subtitle text-start">Information</p>
+                        <h2 class="section-title text-start" style="font-size: 2.5rem;">Plan Your Visit</h2>
+                        
+                        <div class="mt-5">
+                            <h4 style="color: var(--color-accent); margin-bottom: 20px; font-size: 1.2rem;">
+                                <i class="bi bi-clock" style="margin-right: 10px;"></i>Opening Hours
+                            </h4>
+                            <div style="color: var(--color-text-muted); margin-bottom: 30px;">
+                                <p style="margin-bottom: 8px;"><strong style="color: var(--color-text);">Mon - Thu:</strong> 5:00 PM - 10:00 PM</p>
+                                <p style="margin-bottom: 8px;"><strong style="color: var(--color-text);">Fri - Sat:</strong> 5:00 PM - 11:00 PM</p>
+                                <p style="margin-bottom: 8px;"><strong style="color: var(--color-text);">Sunday:</strong> 4:00 PM - 9:00 PM</p>
+                            </div>
+                        </div>
+                        
+                        <div class="mb-4">
+                            <h4 style="color: var(--color-accent); margin-bottom: 20px; font-size: 1.2rem;">
+                                <i class="bi bi-telephone" style="margin-right: 10px;"></i>Contact
+                            </h4>
+                            <p style="color: var(--color-text-muted); margin-bottom: 8px;">
+                                <i class="bi bi-telephone-fill" style="color: var(--color-accent); margin-right: 10px;"></i>
+                                +1 (555) 123-4567
+                            </p>
+                            <p style="color: var(--color-text-muted); margin-bottom: 8px;">
+                                <i class="bi bi-envelope-fill" style="color: var(--color-accent); margin-right: 10px;"></i>
+                                reservations&#64;bodycultureclub.com
+                            </p>
+                        </div>
+                        
+                        <div class="mb-4">
+                            <h4 style="color: var(--color-accent); margin-bottom: 20px; font-size: 1.2rem;">
+                                <i class="bi bi-geo-alt" style="margin-right: 10px;"></i>Location
+                            </h4>
+                            <p style="color: var(--color-text-muted);">
+                                123 Gourmet Avenue<br>
+                                New York, NY 10001
+                            </p>
+                        </div>
+                        
+                        <div style="background: rgba(201, 169, 98, 0.1); padding: 20px; border-left: 3px solid var(--color-accent);">
+                            <p style="color: var(--color-text-muted); font-size: 0.9rem; margin: 0;">
+                                <i class="bi bi-info-circle" style="color: var(--color-accent); margin-right: 8px;"></i>
+                                For parties larger than 8 guests, please contact us directly for private dining options.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-8" data-aos="fade-left">
+                    <form class="reservation-form" id="reservationForm" style="padding: 50px;">
+                        <h3 style="color: var(--color-accent); margin-bottom: 30px; font-family: var(--font-primary);">Reservation Details</h3>
+                        
+                        <div class="row">
+                            <div class="col-md-6">
+                                <div class="form-group">
+                                    <label class="form-label">First Name *</label>
+                                    <input type="text" class="form-control" name="firstName" required placeholder="John">
+                                </div>
+                            </div>
+                            <div class="col-md-6">
+                                <div class="form-group">
+                                    <label class="form-label">Last Name *</label>
+                                    <input type="text" class="form-control" name="lastName" required placeholder="Doe">
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="row">
+                            <div class="col-md-6">
+                                <div class="form-group">
+                                    <label class="form-label">Email Address *</label>
+                                    <input type="email" class="form-control" name="email" required placeholder="john&#64;example.com">
+                                </div>
+                            </div>
+                            <div class="col-md-6">
+                                <div class="form-group">
+                                    <label class="form-label">Phone Number *</label>
+                                    <input type="tel" class="form-control" name="phone" required placeholder="+1 (555) 000-0000">
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="row">
+                            <div class="col-md-4">
+                                <div class="form-group">
+                                    <label class="form-label">Date *</label>
+                                    <input type="date" class="form-control" name="date" required>
+                                </div>
+                            </div>
+                            <div class="col-md-4">
+                                <div class="form-group">
+                                    <label class="form-label">Time *</label>
+                                    <select class="form-control" name="time" required>
+                                        <option value="">Select Time</option>
+                                        <option value="17:00">5:00 PM</option>
+                                        <option value="17:30">5:30 PM</option>
+                                        <option value="18:00">6:00 PM</option>
+                                        <option value="18:30">6:30 PM</option>
+                                        <option value="19:00">7:00 PM</option>
+                                        <option value="19:30">7:30 PM</option>
+                                        <option value="20:00">8:00 PM</option>
+                                        <option value="20:30">8:30 PM</option>
+                                        <option value="21:00">9:00 PM</option>
+                                        <option value="21:30">9:30 PM</option>
+                                    </select>
+                                </div>
+                            </div>
+                            <div class="col-md-4">
+                                <div class="form-group">
+                                    <label class="form-label">Guests *</label>
+                                    <select class="form-control" name="guests" required>
+                                        <option value="">Number</option>
+                                        <option value="1">1 Person</option>
+                                        <option value="2">2 People</option>
+                                        <option value="3">3 People</option>
+                                        <option value="4">4 People</option>
+                                        <option value="5">5 People</option>
+                                        <option value="6">6 People</option>
+                                        <option value="7">7 People</option>
+                                        <option value="8">8 People</option>
+                                    </select>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label class="form-label">Seating Preference</label>
+                            <div class="row">
+                                <div class="col-md-4">
+                                    <div class="form-check" style="margin-bottom: 10px;">
+                                        <input class="form-check-input" type="radio" name="seating" id="diningRoom" value="dining" checked style="accent-color: var(--color-accent);">
+                                        <label class="form-check-label" for="diningRoom" style="color: var(--color-text-muted);">Main Dining Room</label>
+                                    </div>
+                                </div>
+                                <div class="col-md-4">
+                                    <div class="form-check" style="margin-bottom: 10px;">
+                                        <input class="form-check-input" type="radio" name="seating" id="patio" value="patio" style="accent-color: var(--color-accent);">
+                                        <label class="form-check-label" for="patio" style="color: var(--color-text-muted);">Garden Patio</label>
+                                    </div>
+                                </div>
+                                <div class="col-md-4">
+                                    <div class="form-check" style="margin-bottom: 10px;">
+                                        <input class="form-check-input" type="radio" name="seating" id="bar" value="bar" style="accent-color: var(--color-accent);">
+                                        <label class="form-check-label" for="bar" style="color: var(--color-text-muted);">Bar Seating</label>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="row">
+                            <div class="col-md-6">
+                                <div class="form-group">
+                                    <label class="form-label">Occasion</label>
+                                    <select class="form-control" name="occasion">
+                                        <option value="">Select Occasion (Optional)</option>
+                                        <option value="birthday">Birthday</option>
+                                        <option value="anniversary">Anniversary</option>
+                                        <option value="business">Business Dinner</option>
+                                        <option value="date">Date Night</option>
+                                        <option value="engagement">Engagement</option>
+                                        <option value="other">Other</option>
+                                    </select>
+                                </div>
+                            </div>
+                            <div class="col-md-6">
+                                <div class="form-group">
+                                    <label class="form-label">Dietary Restrictions</label>
+                                    <select class="form-control" name="dietary">
+                                        <option value="">None</option>
+                                        <option value="vegetarian">Vegetarian</option>
+                                        <option value="vegan">Vegan</option>
+                                        <option value="gluten-free">Gluten-Free</option>
+                                        <option value="dairy-free">Dairy-Free</option>
+                                        <option value="nut-allergy">Nut Allergy</option>
+                                        <option value="other">Other (specify in notes)</option>
+                                    </select>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label class="form-label">Special Requests</label>
+                            <textarea class="form-control" name="requests" rows="4" placeholder="Any special requests, allergies, or additional information..."></textarea>
+                        </div>
+                        
+                        <div class="form-group">
+                            <div class="form-check">
+                                <input class="form-check-input" type="checkbox" id="newsletter" name="newsletter" style="accent-color: var(--color-accent);">
+                                <label class="form-check-label" for="newsletter" style="color: var(--color-text-muted); font-size: 0.9rem;">
+                                    Sign me up for exclusive offers and events
+                                </label>
+                            </div>
+                        </div>
+                        
+                        <button type="submit" class="btn btn-primary w-100" style="padding: 18px;">
+                            <i class="bi bi-calendar-check" style="margin-right: 10px;"></i>Confirm Reservation
+                        </button>
+                        
+                        <p style="color: var(--color-text-muted); font-size: 0.8rem; text-align: center; margin-top: 20px; margin-bottom: 0;">
+                            <i class="bi bi-shield-check" style="color: var(--color-accent); margin-right: 5px;"></i>
+                            Your information is secure and will never be shared with third parties.
+                        </p>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Private Events CTA -->
+    <section style="background: var(--color-secondary);">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6" data-aos="fade-right">
+                    <p class="section-subtitle text-start">Private Dining</p>
+                    <h2 class="section-title text-start">Host Your Event</h2>
+                    <p style="color: var(--color-text-muted); margin: 20px 0;">
+                        From intimate gatherings to corporate celebrations, our private dining rooms 
+                        offer an exclusive setting for your special occasions. Our events team will 
+                        work with you to create a customized experience.
+                    </p>
+                    <ul style="color: var(--color-text-muted); list-style: none; padding: 0; margin-bottom: 30px;">
+                        <li style="margin-bottom: 10px;"><i class="bi bi-check-lg" style="color: var(--color-accent); margin-right: 10px;"></i> Private rooms for 8-50 guests</li>
+                        <li style="margin-bottom: 10px;"><i class="bi bi-check-lg" style="color: var(--color-accent); margin-right: 10px;"></i> Customized menus</li>
+                        <li style="margin-bottom: 10px;"><i class="bi bi-check-lg" style="color: var(--color-accent); margin-right: 10px;"></i> Dedicated event coordinator</li>
+                        <li style="margin-bottom: 10px;"><i class="bi bi-check-lg" style="color: var(--color-accent); margin-right: 10px;"></i> Audio-visual equipment available</li>
+                    </ul>
+                    <a href="/Home/Reservations" class="btn btn-outline">Inquire Now</a>
+                </div>
+                <div class="col-lg-6" data-aos="fade-left">
+                    <img src="https://kimi-web-img.moonshot.cn/img/www.fourseasons.com/5433aad88c5cb7567ca458e94d1197876dbdf6d5.jpg" alt="Private Dining" style="width: 100%; height: 400px; object-fit: cover;">
+                </div>
+            </div>
+        </div>
+    </section>
+
